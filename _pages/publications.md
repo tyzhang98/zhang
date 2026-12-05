@@ -14,18 +14,18 @@ other_lang_url: /publications-cn/
     <li><a href="#unpublished-papers">Manuscripts under review</a>
         <ul>
             <li><a href="#paper-submitted-cognition">1. Cognition</a></li>
-            <li><a href="#paper-review-jep">2. JEP: General</a></li>
-            <li><a href="#paper-prep-6">3. Cognitive Science</a></li>
+            <li><a href="#paper-prep-6">2. Cognitive Science</a></li>
         </ul>
     </li>
     <li><a href="#published-papers">Published papers</a>
         <ul>
-            <li><a href="#paper-review-tp">1. Transl. Psychiatry</a></li>
-            <li><a href="#paper-prep-5">2. Child Dev.</a></li>
-            <li><a href="#paper-prep-4">3. BMC Med.</a></li>
-            <li><a href="#paper-prep-3">4. Schizophr. Bull.</a></li>
-            <li><a href="#paper-prep-2">5. Int. J. Clin. Health Psychol.</a></li>
-            <li><a href="#paper-prep-1">6. Schizophr. Res.</a></li>
+            <li><a href="#paper-review-jep">1. JEP: General</a></li>
+            <li><a href="#paper-review-tp">2. Transl. Psychiatry</a></li>
+            <li><a href="#paper-prep-5">3. Child Dev.</a></li>
+            <li><a href="#paper-prep-4">4. BMC Med.</a></li>
+            <li><a href="#paper-prep-3">5. Schizophr. Bull.</a></li>
+            <li><a href="#paper-prep-2">6. Int. J. Clin. Health Psychol.</a></li>
+            <li><a href="#paper-prep-1">7. Schizophr. Res.</a></li>
         </ul>
     </li>
     <li><a href="#collaborative-pubs">Collaborative publications</a>
@@ -60,21 +60,6 @@ other_lang_url: /publications-cn/
             </div>
         </div>
 
-        <div class="timeline-item" id="paper-review-jep">
-            <div class="timeline-marker"></div>
-            <time class="tl-date" datetime="2026-05">May 2026</time>
-            <div class="timeline-content">
-                <div class="tl-paper-title">Hierarchical organization of cognitive processes underlies low cross-task correlations in inhibitory control: Evidence from drift diffusion modeling</div>
-                <div class="tl-journal">Submitted to <strong><em>Journal of Experimental Psychology: General</em></strong></div>
-                <div class="tl-gallery">
-                    <div class="tl-gallery-item">
-                        <div class="tl-gallery-label">Figure 1</div>
-                        <button type="button" class="tl-figure-trigger" aria-label="Enlarge figure" data-img-src="/zhang/images/JEP-Figure1.png"><img src="/zhang/images/JEP-Figure1.png" alt="Figure 1"></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
         <div class="timeline-item" id="paper-prep-6">
             <div class="timeline-marker"></div>
             <time class="tl-date" datetime="2026-01">January 2026</time>
@@ -97,6 +82,21 @@ other_lang_url: /publications-cn/
 
 <div class="publications-container">
     <div class="timeline">
+
+        <div class="timeline-item" id="paper-review-jep">
+            <div class="timeline-marker"></div>
+            <time class="tl-date" datetime="2026-12">December 2026</time>
+            <div class="timeline-content">
+                <div class="tl-paper-title">Processes That Separate Tasks Need Not Separate People: A Process-Level Account of Weak Cross-Task Correlations in Inhibitory Control</div>
+                <div class="tl-journal">Accepted 5 December 2026 · <strong><em>Journal of Experimental Psychology: General</em></strong> (publication details pending)</div>
+                <div class="tl-gallery">
+                    <div class="tl-gallery-item">
+                        <div class="tl-gallery-label">Figure 1</div>
+                        <button type="button" class="tl-figure-trigger" aria-label="Enlarge figure" data-img-src="/zhang/images/JEP-Figure1.jpg"><img src="/zhang/images/JEP-Figure1.jpg" alt="JEP: General Figure 1: inhibitory-control tasks and cross-task correlations"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <div class="timeline-item" id="paper-review-tp">
             <div class="timeline-marker"></div>
