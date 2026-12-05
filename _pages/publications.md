@@ -88,7 +88,7 @@ other_lang_url: /publications-cn/
             <time class="tl-date" datetime="2026-12">December 2026</time>
             <div class="timeline-content">
                 <div class="tl-paper-title">Processes That Separate Tasks Need Not Separate People: A Process-Level Account of Weak Cross-Task Correlations in Inhibitory Control</div>
-                <div class="tl-journal">Accepted 5 December 2026 · <strong><em>Journal of Experimental Psychology: General</em></strong> (publication details pending)</div>
+                <div class="tl-journal">2026-12-05 · <strong><em>Journal of Experimental Psychology: General</em></strong> (Accepted)</div>
                 <div class="tl-gallery">
                     <div class="tl-gallery-item">
                         <div class="tl-gallery-label">Figure 1</div>
