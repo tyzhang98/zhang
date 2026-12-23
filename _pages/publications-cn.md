@@ -13,8 +13,9 @@ other_lang_url: /publications/
 <ul class="publication-index-list">
     <li><a href="#unpublished-papers">在投论文</a>
         <ul>
-            <li><a href="#paper-submitted-cognition">1. Cognition</a></li>
-            <li><a href="#paper-prep-6">2. Cognitive Science</a></li>
+            <li><a href="#paper-submitted-chb">1. Computers in Human Behavior</a></li>
+            <li><a href="#paper-submitted-cognition">2. Cognition</a></li>
+            <li><a href="#paper-prep-6">3. Cognitive Science</a></li>
         </ul>
     </li>
     <li><a href="#published-papers">发表论文</a>
@@ -44,6 +45,21 @@ other_lang_url: /publications/
 
 <div class="publications-container">
     <div class="timeline">
+
+        <div class="timeline-item" id="paper-submitted-chb">
+            <div class="timeline-marker"></div>
+            <time class="tl-date" datetime="2026-12">2026年12月</time>
+            <div class="timeline-content">
+                <div class="tl-paper-title">How, not just how much: Generative AI use profiles, executive function, and brain activity across two university samples</div>
+                <div class="tl-journal">Submitted to <strong><em>Computers in Human Behavior</em></strong></div>
+                <div class="tl-gallery">
+                    <div class="tl-gallery-item">
+                        <div class="tl-gallery-label">图1</div>
+                        <button type="button" class="tl-figure-trigger" aria-label="放大图片" data-img-src="/zhang/images/CHB-GenAI-Figure1.jpg"><img src="/zhang/images/CHB-GenAI-Figure1.jpg" alt="GenAI use profiles, executive function, and brain activity: study design and analytical framework"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
 
         <div class="timeline-item" id="paper-submitted-cognition">
             <div class="timeline-marker"></div>
