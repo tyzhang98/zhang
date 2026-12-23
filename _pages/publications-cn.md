@@ -54,7 +54,7 @@ other_lang_url: /publications/
                 <div class="tl-journal">Submitted to <strong><em>Computers in Human Behavior</em></strong></div>
                 <div class="tl-gallery">
                     <div class="tl-gallery-item">
-                        <div class="tl-gallery-label">图1</div>
+                        <div class="tl-gallery-label">Figure 1</div>
                         <button type="button" class="tl-figure-trigger" aria-label="放大图片" data-img-src="/zhang/images/CHB-GenAI-Figure1.jpg"><img src="/zhang/images/CHB-GenAI-Figure1.jpg" alt="GenAI use profiles, executive function, and brain activity: study design and analytical framework"></button>
                     </div>
                 </div>
